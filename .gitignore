@@ -24,3 +24,14 @@ hs_err_pid*
 replay_pid*
 
 urls.txt
+
+# Скачанные файлы
+downloads/
+*.part
+
+# Итоговый отчёт
+report.txt
+
+# Настройки IDE
+.vscode/
+.idea/
